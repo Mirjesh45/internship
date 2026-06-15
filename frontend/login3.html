@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Role Login Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            width: 320px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #message {
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>Login Page</h2>
+
+        <select id="role">
+            <option value="">Select Role</option>
+            <option value="student">Student</option>
+            <option value="admin">Admin</option>
+            <option value="management">Management</option>
+        </select>
+
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button onclick="login()">Login</button>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        let users = {
+    student: {
+        username: "student",
+        password: "student123"
+    },
+    admin: {
+        username: "admin",
+        password: "admin123"
+    },
+    management: {
+        username: "management",
+        password: "manage123"
+    }
+};
+
+// Store login data in localStorage
+localStorage.setItem("users", JSON.stringify(users));
+
+function login() {
+    let role = document.getElementById("role").value;
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+    let message = document.getElementById("message");
+
+    let storedUsers = JSON.parse(localStorage.getItem("users"));
+
+    if (role === "") {
+        message.style.color = "red";
+        message.innerHTML = "Please select a role";
+        return;
+    }
+
+    if (
+        username === storedUsers[role].username &&
+        password === storedUsers[role].password
+    ) {
+        message.style.color = "green";
+        message.innerHTML = role.toUpperCase() + " Login Successful";
+
+        localStorage.setItem("loggedInUser", username);
+        localStorage.setItem("loggedInRole", role);
+    } else {
+        message.style.color = "red";
+        message.innerHTML = "Invalid username or password";
+    }
+}
+    </script>
+</body>
+</html>
