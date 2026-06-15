@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div class="cover">
+    <div class="title">VOGUE</div>
+    <div class="orange-box"></div>
+    <div class="orange-small"></div>
+    <img class="model" src="./Untitled - June 04, 2026 at 11.12.56-1.png" alt="model">
+    <div class="month">JUL</div>
+    <div class="barcode"></div>
+    <div class="left-text">
+      MAKE IT<br>
+      POP AND<br>
+      SIZZLE
+    </div>
+    <div class="make">MAKE IT</div>
+    <div class="right-text">
+      FA<br>
+      SHI<br>
+      ON
+    </div>
+    <div class="site">www.fashion.pk</div>
+  </div>
+<style>
+    body {
+      margin: 0;
+      background: white;                
+    }
+
+    .cover {
+      width: 736px;
+      height: 1040px;
+      margin: auto;
+      position: relative;
+      background: #f1f1f1ab;
+      overflow: hidden;
+    }
+
+    .title {
+      position: absolute;
+      top: 20px;
+      left: 70px;
+      font-size: 155px;
+      letter-spacing: 4px;
+      font-weight: 500;
+      z-index: 5;
+    }
+
+    .orange-box {
+      position: absolute;
+      top: 165px;
+      left: 230px;
+      width: 420px;
+      height: 725px;
+      background: #c82805;
+      z-index: 1;
+    }
+
+    .orange-small {
+       position: absolute;
+       top: 690px;
+       left: 70px;
+       width: 280px;
+       height: 230px;
+       background: rgba(200, 40, 5, 0.75);
+       z-index: 4;
+   }   
+
+   .model {
+       position: absolute;
+       top: 210px;
+       left: 125px;
+       width: 500px;
+       height: 620px;
+       object-fit: cover;
+       z-index: 3;
+    }
+
+        .month {
+      position: absolute;
+      top: 160px;
+      right: 85px;
+      font-size: 25px;
+      z-index: 6;
+    }
+
+    .barcode {
+      position: absolute;   
+      top: 220px;
+      right: 50px;
+      width: 75px;
+      height: 70px;
+      background: repeating-linear-gradient(
+        90deg,
+        #000 0 3px,
+        transparent 3px 7px
+      );
+      z-index: 6;
+      transform: rotate(90deg);
+    }
+
+        .left-text {
+      position: absolute;
+      bottom: 70px;
+      left: 45px;
+      font-size: 48px;
+      line-height: 0.85;
+      z-index: 7;
+    }
+
+    .right-text {
+      position: absolute;
+      right: 5px;
+      bottom: 165px;
+      font-size: 70px;
+      line-height: 0.75;
+      z-index: 7;
+      font-style: italic;
+    }
+
+    .site {
+      position: absolute;
+      bottom: 40px;
+      left: 305px;
+      font-size: 18px;
+      z-index: 8;
+    }
+
+           .make {
+      position: absolute;
+      bottom: 140px;
+      left: 65px;
+      font-size: 48px;
+      line-height: 0.85;
+      z-index: 7;
+      color: white;
+    }
+</style>
+    
+</body>
+</html>
+

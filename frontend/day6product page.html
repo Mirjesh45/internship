@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMS Gift Shop</title>
+
+  </head>
+
+<body>
+
+  <nav>
+    <div class="logo">AMS Gift Shop</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#contact">Contact</a></li><script src="script.js"></script>
+      <li><a href="#login">Login</a></li>
+    </ul>
+  </nav>
+
+  <section class="home" id="home">
+    <div class="home-content">
+      <h1>Find Beautiful <span>Gifts</span> Easily</h1>
+      <p>Choose special gifts for birthdays, weddings, anniversaries, and memorable moments.</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="title">About Us</h2>
+    <p>
+      AMS Gift Shop provides stylish, creative, and affordable gifts for all occasions.
+      We focus on customer happiness, quality products, and beautiful gift collections
+      that make every moment special.
+    </p>
+  </section>
+
+  <section class="products" id="products">
+    <h2 class="title">Our Products</h2>
+
+    <div class="product-box">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=80">
+        <div class="card-content">
+          <h3>Birthday Gift Box</h3>
+          <p>Colorful surprise gift box for birthday celebrations.</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80">
+        <div class="card-content">
+          <h3>Flower Bouquet</h3>
+          <p>Fresh and beautiful bouquet for your loved ones.</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1607344645866-009c7d5a2c41?auto=format&fit=crop&w=800&q=80">
+        <div class="card-content">
+          <h3>Personalized Mug</h3>
+          <p>Custom mug with photo and name printing.</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="title">Contact Us</h2>
+
+    <form>
+      <input type="text" placeholder="Enter your name" required>
+      <input type="email" placeholder="Enter your email" required>
+      <input type="tel" placeholder="Enter your phone number" required>
+      <button class="btn" type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section class="login" id="login">
+    <h2 class="title">Login</h2>
+
+    <form>
+      <input type="email" placeholder="Enter your email" required>
+      <input type="password" placeholder="Enter your password" required>
+      <button class="btn" type="submit">Login</button>
+
+      <div class="login-links">
+        <a href="signup.html">Sign Up</a>
+        <a href="#">Forgot Password?</a>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 AMS Gift Shop. All Rights Reserved.</p>
+  </footer>
+
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4fff0;
+      color: #222;
+    }
+
+    nav {
+      width: 90%;
+      margin: 20px auto;
+      padding: 18px 40px;
+      background: white;
+      border-radius: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 5%;
+      z-index: 1000;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #2f7d32;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      color: #2f7d32;
+    }
+
+    .home {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.35)),
+      url("./gift-bg.jpg");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      padding-left: 8%;
+      color: white;
+    }
+
+    .home-content {
+      max-width: 600px;
+    }
+
+    .home-content h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .home-content span {
+      color: #a8ff8f;
+    }
+
+    .home-content p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      padding: 13px 28px;
+      background: #2f7d32;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: #1f5c22;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 36px;
+      color: #2f7d32;
+      margin-bottom: 40px;
+    }
+
+    .about {
+      background: white;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    .products {
+      background: #eaffdf;
+    }
+
+    .product-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      color: #2f7d32;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      margin-bottom: 15px;
+    }
+
+    .contact {
+      background: white;
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #f3ffe9;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      margin: 12px 0;
+      border: none;
+      border-radius: 12px;
+      outline: none;
+      background: white;
+    }
+
+    .login {
+      background: linear-gradient(135deg, #d8ffd0, #ffffff);
+    }
+
+    .login-links {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .login-links a {
+      color: #2f7d32;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 8px;
+    }
+
+    footer {
+      background: #2f7d32;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .home-content h1 {
+        font-size: 38px;
+      }
+    }
+  </style>
+</body>
+</html>

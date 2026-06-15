@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     Name:
+    <input type="text" id="name"><br><br>
+    Register Number:
+    <input type="number" id="reg"><br><br>
+    Department:
+    <input type="text" id="dept"><br><br>
+    College Name:
+    <input type="text" id="college"><br><br>
+    College Address:
+    <input type="text" id="address"><br><br>
+        <button onclick="getStudentDetails(displayStudentDetails)">
+        Submit
+    </button>
+    <script>
+        function getStudentDetails(callback) {
+            let student = {
+                name: document.getElementById("name").value,
+                regNo: document.getElementById("reg").value,
+                dept: document.getElementById("dept").value,
+                collegeName: document.getElementById("college").value,
+                collegeAddress: document.getElementById("address").value
+            };
+
+            callback(student);
+        }
+        function displaystudentdetails(student){
+            console.log("name:",student.name);
+            console.log("regno:",student.regNo);
+            console.log("dept:",student.dept);
+            console.log("college name:",student.collegeName);
+            console.log("college address:",student.collegeAddress);
+        }
+
+
+        </script>
+</body>
+</html>

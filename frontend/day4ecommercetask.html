@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ecommerce Store</title>
+</head>
+<body>
+<div class="container">
+<div class="products">
+<div class="card active">
+<div class="image-box">
+ <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="">
+    </div>
+      <div class="content">
+           <h3>Training Shoes</h3>
+            <p>The Nike SuperRep Go shoes combine comfortable foam cushioning.</p>
+            <div class="price">$129.99</div>
+            <div class="btn">Add to cart</div>
+        </div>
+    </div>
+    <div class="card active">
+        <div class="image-box">
+            <img src="https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=500" alt="">
+        </div>
+        <div class="content">
+            <h3>Training Shoes</h3>
+            <p>The Nike SuperRep Go shoes combine comfortable foam cushioning.</p>
+            <div class="price">$129.99</div>
+            <div class="quantity">
+                <button class="qty-btn">−</button>
+                <div class="number">1</div>
+                <div class="qty-btn">+</div>
+            </div>
+        </div>
+    </div>
+    <div class="card active">
+        <div class="image-box">
+            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=500" alt="">
+        </div>
+        <div class="content">
+            <h3>Training Shoes</h3>
+            <p>The Nike SuperRep Go shoes combine comfortable foam cushioning.</p>
+            <div class="price">$129.99</div>
+            <div class="btn">Add to cart</div>
+        </div>
+    </div>
+    <div class="card active">
+        <div class="image-box">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="">
+        </div>
+
+        <div class="content">
+            <h3>Training Shirt</h3>
+            <p>The Nike SuperRep Go shoes combine comfortable foam cushioning.</p>
+
+            <div class="price">$129.99</div>
+
+            <div class="btn">Add to cart</div>
+        </div>
+    </div>
+    <div class="card active">
+        <div class="image-box">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="">
+        </div>
+        <div class="content">
+            <h3>Training Shoes</h3>
+            <p>The Nike SuperRep Go shoes combine comfortable foam cushioning.</p>
+            <div class="price">$129.99</div>
+            <div class="btn">Add to cart</div>
+        </div>
+    </div>
+    <div class="card active">
+        <div class="image-box">
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500" alt="">
+        </div>
+        <div class="content">
+            <h3>Training Shoes</h3>
+            <p>The Nike SuperRep Go shoes combine comfortable foam cushioning.</p>
+            <div class="price">$129.99</div>
+            <div class="btn">Add to cart</div>
+        </div>
+    </div>
+</div>
+</div>
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    perspective: 100px;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#f4c37a,#c8e0b2);
+}
+
+.container{
+    width:1100px;
+    perspective: 100px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    background:#fff;
+    border-radius:25px;
+    padding:18px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+    transition:.4s;
+    overflow:hidden;
+    perspective: 100px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(245, 243, 243, 0.2);
+    transform: matrix3d(100px);
+}
+
+.image-box{
+    width:100%;
+    height:180px;
+    background:#f3f3f3;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.image-box img{
+    width:90%;
+    transition:.5s;
+    cursor:pointer;
+}
+
+
+.image-box img:hover{
+    transform:scale(1.2) rotate(-5deg);
+}
+
+.content{
+    padding-top:15px;
+}
+
+.content h3{
+    color:#666;
+    margin-bottom:5px;
+}
+
+.content p{
+    color:#aaa;
+    font-size:14px;
+    line-height:20px;
+}
+
+.price{
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.btn{
+    width:100%;
+    border:none;
+    padding:15px;
+    background:linear-gradient(to right,#ffbe0b,#ff9f1c);
+    color:#fff;
+    font-size:18px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+
+.active:hover{
+    transform: scale(1.05);
+    border:2px solid orange;
+}
+
+.quantity{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:10px;
+    text-align: center;
+}
+
+.qty-btn{
+    width:65px;
+    height:65px;
+    border:none;
+    border-radius:18px;
+    background:#ffbe0b;
+    color:#fff;
+    font-size:32px;
+    cursor:pointer;
+    justify-content: center;
+    align-content: center;
+}
+
+.number{
+    font-size:35px;
+}
+
+</style>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <div class="cover">
+    <div class="top-line"></div>
+    <div class="bottom-line"></div>
+    <div class="box"></div>
+    <img src="./Untitled - June 04, 2026 at 11.12.56-1.png" class="model">
+    <div class="side-text">OUR MILLENNIAL<br>FEATURE</div>
+    <div class="title">STREET</div>
+    <div class="the">THE</div>
+    <div class="issue">
+      NO. 003<br>
+      JUNE 2017
+    </div>
+    <div class="articles">
+      <h4>ARTICLE</h4>
+      <p>Coming Out Story:<br>When is really the<br>right time?</p>
+      <h4>ONE ON ONE</h4>
+      <p>John Carlo Alvarez<br>I’m too lazy to<br>function!</p>
+      <h4>ENTERTAINMENT</h4>
+      <p>Chewing Gum:<br>You’re New<br>Favorite</p>
+    </div>
+    <div class="barcode">
+      |||||||||||||||||||
+    </div>
+    <div class="numbers">234567890128</div>
+  </div>
+  <style>
+    body {
+      margin: 0;
+      background: white;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .cover {
+      width: 736px;
+      height: 1040px;
+      margin: auto;
+      position: relative;
+      background: #f1f1f1ab;
+      overflow: hidden;
+    }
+
+    .top-line,
+    .bottom-line {
+      position: absolute;
+      width: 310px;
+      height: 3px;
+      background: black;
+      left: 213px;
+    }
+
+    .top-line { top: 45px; }
+    .bottom-line { bottom: 45px; }
+
+    .box {
+      position: absolute;
+      left: 90px;
+      top: 90px;
+      width: 555px;
+      height: 830px;
+      background: grey;
+      opacity: 0.5;
+    }
+
+    .model {
+      position: absolute;
+      left: 220px;
+      top: 115px;
+      width: 330px;
+      height: 805px;
+      object-fit: cover;
+      z-index: 1;
+    }
+
+    .title {
+      position: absolute;
+      left: -65px;
+      top: 555px;
+      font-size: 82px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      transform: rotate(-90deg);
+      z-index: 4;
+    }
+
+    .the {
+      position: absolute;
+      left: 23px;
+      top: 710px;
+      font-size: 28px;
+      font-weight: 900;
+      transform: rotate(-90deg);
+      z-index: 4;
+    }
+
+    .side-text {
+      position: absolute;
+      left: 65px;
+      top: 90px;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-size: 17px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      z-index: 4;
+    }
+
+    .issue {
+      position: absolute;
+      right: 70px;
+      top: 115px;
+      text-align: right;
+      font-size: 19px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      line-height: 1.8;
+      z-index: 4;
+    }
+
+    .articles {
+      position: absolute;
+      right: 5px;
+      top: 580px;
+      width: 220px;
+      text-align: center;
+      font-weight: bold;
+      z-index: 4;
+    }
+
+    .articles h4 {
+      font-size: 14px;
+      margin: 20px 0 4px;
+    }
+
+    .articles p {
+      font-size: 19px;
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    .barcode {
+      position: absolute;
+      left: 28px;
+      bottom: 105px;
+      font-family: monospace;
+      font-size: 16px;
+      line-height: 0.7;
+      transform: rotate(90deg);
+      letter-spacing: -4px;
+      z-index: 4;
+    }
+
+    .numbers {
+      position: absolute;
+      left: 5px;
+      bottom: 100px;
+      font-size: 15px;
+      transform: rotate(90deg);
+      z-index: 4;
+    }
+  </style>
+</body>
+</html>
